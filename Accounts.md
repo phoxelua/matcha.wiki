@@ -1,5 +1,3 @@
 # Accounts
 
 ## Plaid
-
-## Heroku
