@@ -7,3 +7,9 @@ Configure linter to run before push: `pre-commit install --hook-type pre-push`
 ### Linter
 
 Manually running linter: `pre-commit run --all-files` 
+
+## Style Guides
+
+- [React/JSX](https://github.com/airbnb/javascript/tree/master/react)
+- [CSS/SASS](https://github.com/airbnb/css)
+- [BEM Syntax for HTML Classes](http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/)
