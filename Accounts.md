@@ -6,5 +6,6 @@ Credentials
 
 ## Travis CI
 
-[Travis](https://travis-ci.org/phoxelua/bettermint)
+https://travis-ci.org/phoxelua/bettermint
+
 Permissions for Travis are granted via Github OAuth.
