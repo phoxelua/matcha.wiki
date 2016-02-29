@@ -1,6 +1,6 @@
 ## Setup
 
-1. `mkvirtualenv bettermint`
+1. `mkvirtualenv bettermint` -p python3
 2. `./bootstrap.sh`
 
 ## Running server locally
