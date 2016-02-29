@@ -1,12 +1,15 @@
 ## Setup
 
-Configure linter to run before push: `pre-commit install --hook-type pre-push`
+1. `mkvirtualenv bettermint`
+2. `./bootstrap.sh`
 
 ## Useful commands
 
 ### Linter
 
 Manually running linter: `pre-commit run --all-files` 
+
+Configure linter to run before push: `pre-commit install --hook-type pre-push`
 
 ## Style Guides
 
