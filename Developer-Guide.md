@@ -3,6 +3,9 @@
 1. `mkvirtualenv bettermint`
 2. `./bootstrap.sh`
 
+## Running server locally
+
+
 ## Useful commands
 
 ### Linter
