@@ -5,14 +5,22 @@
 
 ## Running server locally
 
+Flask web server: `./manage.py runserver`
+
+Webpack server: `./manage.py webpack`
 
 ## Useful commands
+
+### Debugging
+
+Run ipython w/ preloaded modules: `./manage.py shell` (incomplete, done when db configured)
 
 ### Linter
 
 Manually running linter: `pre-commit run --all-files` 
 
 Configure linter to run before push: `pre-commit install --hook-type pre-push`
+
 
 ## Style Guides
 
