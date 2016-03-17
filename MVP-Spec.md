@@ -1,5 +1,3 @@
-# MVP Spec for Bettermint
-
 ## Table of Contents
 
 - [Summary](#summary)
