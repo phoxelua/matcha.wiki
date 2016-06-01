@@ -1,6 +1,6 @@
 ## Setup
 
-1. `mkvirtualenv matcha -p python3` 
+1. `mkvirtualenv matcha -p python3.5` 
 2. `./bootstrap.sh`
 
 ## Running server locally
